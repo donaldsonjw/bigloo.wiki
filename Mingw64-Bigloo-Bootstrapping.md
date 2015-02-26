@@ -1,7 +1,7 @@
 
 # Mingw64 Bootstrapping #
 
-* First, to bootstrap Mingw64 build of Bigloo, you must have an existing bigloo compiler. It need not be for Windows. In fact, I have only done the bootstrapping process on linux and then copied the resulting sources to windows for compilation.
+* First, to bootstrap the Mingw64 Win64 build of Bigloo, you must have an existing bigloo compiler. It need not be for Windows. In fact, I have only done the bootstrapping process on linux and then copied the resulting sources to windows for compilation.
 
 * Clone the WIN64 Branch with the command:
 `git clone https://github.com/donaldsonjw/bigloo.git --branch WIN64`
@@ -37,7 +37,7 @@ For example, on my personal linux machine `BGLBUILDBINDIR=/home/jwd/apps/bin`.
 
 * Now run: `./configure --prefix=<installation path prefix> --disable-libuv --disable-wav` It is currently necessary to disable libuv and wav support because the necessary Win64 changes have not been made.
 
-* To complete the build run: `make; make install`
+* To complete the build, run: `make; make install`
 
 
 
